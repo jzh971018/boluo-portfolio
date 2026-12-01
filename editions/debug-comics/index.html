@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f3edd8"><link rel="icon" type="image/png" href="../../assets/mascot/front.png"><title>菠萝吹雪 · 开发现场画报</title><link rel="stylesheet" href="layout.css"><script defer src="../../assets/catalog.js"></script>
+<script defer src="../../assets/switcher.js" data-edition="debug-comics"></script>
+</head><body>
+<a class="skip" href="#cover">跳到正文</a>
+<div class="comic">
+<header class="mast"><a class="brand" href="#cover"><i aria-hidden="true"></i>开发现场画报</a><nav aria-label="章节"><a href="#stories">项目三话</a><a href="#bio">作者</a><a class="pdf" href="../../assets/resume.pdf" download="菠萝吹雪-软件工程师简历.pdf">简历 PDF ↓</a></nav></header>
+<main>
+<header class="cover" id="cover"><div class="title-panel"><p class="subtitle">软件工程师的现场漫画</p><h1>菠萝吹雪<br><em>修 Bug!</em></h1><p class="intro">搜索转圈、机房断网、发布太慢。跟我进现场，看看这些麻烦是怎么修好的。</p><a class="read" href="#stories">开读三话 <span aria-hidden="true">↓</span></a></div>
+<div class="hero-panel"><img src="../../assets/mascot/comic-cover.webp" fetchpriority="high" width="768" height="768" alt="戴墨镜的菠萝吹雪站在开发现场画报封面。"><p class="bub">带我去现场！</p></div></header>
+<section id="stories"><header class="story-head"><h2>项目三话</h2><span>选一格，读完整故事 ↘</span></header><div class="story-grid"><button class="panel" type="button" aria-label="阅读第一话，查不到的那句话" aria-haspopup="dialog"><span class="ptag">第一话</span><img src="../../assets/mascot/comic-search.webp" alt="菠萝吹雪和档案柜，知识库检索故事的项目配图。" width="627" height="627"><span class="summary"><span><strong>查不到的那句话</strong><small>拾页 · 团队知识库</small></span><b class="arrow" aria-hidden="true">↗</b></span></button>
+<button class="panel" type="button" aria-label="阅读第二话，消失的信号格" aria-haspopup="dialog"><span class="ptag">第二话</span><img src="../../assets/mascot/comic-field.webp" alt="菠萝吹雪和地下机房，离线巡检故事的项目配图。" width="627" height="627"><span class="summary"><span><strong>消失的信号格</strong><small>折线 · 离线巡检应用</small></span><b class="arrow" aria-hidden="true">↗</b></span></button>
+<button class="panel" type="button" aria-label="阅读第三话，等一壶茶的发布" aria-haspopup="dialog"><span class="ptag">第三话</span><img src="../../assets/mascot/comic-release.webp" alt="菠萝吹雪和发布控制台，团队发布故事的项目配图。" width="627" height="627"><span class="summary"><span><strong>等一壶茶的发布</strong><small>码头 · 开发者发布台</small></span><b class="arrow" aria-hidden="true">↗</b></span></button></div></section>
+<section class="bio" id="bio"><div><h2>作者自述</h2><h3>菠萝吹雪<span>／ 软件工程师</span></h3><p>在杭州写软件。大学时给机房做了本设备借用簿，后来做过巡检表单、知识库和发布工具。平时用 TypeScript、React 和 PostgreSQL，下班爱修机械键盘。</p></div><div class="credit"><p><b>2025—至今</b> 果核工具室 · 全栈工程师</p><p><b>2023—2025</b> 纸间协作 · 软件工程师</p><p><b>2021—2023</b> 岛屿软件 · 前端工程师</p><a href="mailto:boluo@example.com">联系作者 ↗ <small>示例邮箱</small></a></div></section>
+</main><footer><span>菠萝吹雪 · 示例履历</span><a href="https://github.com/WaHaiLong/comic-explainer">模板来源 · Comic Explainer ↗</a></footer></div>
+<dialog id="reader" aria-labelledby="read-title"><div class="reading"><div class="reader-bar"><span>开发现场画报</span><button class="close" type="button" aria-label="合上漫画">合上 ×</button></div><div class="spread"><div class="scene-wrap"><img id="scene" alt=""><p class="bub" id="quote"></p></div><article><p class="kicker" id="episode"></p><h2 id="read-title"></h2><p class="meta" id="read-meta"></p><h3>现场</h3><p id="read-scene"></p><h3>怎么修</h3><p id="read-fix"></p><div class="punch"><b id="read-stat"></b><p id="read-result"></p></div></article></div><nav class="page-nav" aria-label="翻话"><button id="back" type="button">← 上一话</button><span id="counter"></span><button id="forth" type="button">下一话 →</button></nav></div></dialog>
+<script type="application/json" id="episodes">[{"id": "search", "name": "拾页", "type": "团队知识库", "case": "查不到的那句话", "quote": "明明读过，怎么找不到？", "scene": "同事记得原文中的一句话，却忘了文档名。十万条文档里，一加作者和权限筛选，搜索就慢了下来。", "fix": "回放慢查询，把权限检查移进数据库查询，并为常用筛选建组合索引。", "result": "同一批查询的 P95 耗时从 1,800 毫秒缩短到 240 毫秒。", "stat": "1,800 → 240 ms", "tech": "PostgreSQL · TypeScript", "song": "抽屉里的回声", "genre": "爵士律动", "bpm": 94, "color": "#ed9b48", "seconds": 21.23}, {"id": "field", "name": "折线", "type": "离线巡检应用", "case": "消失的信号格", "quote": "断网了，这半张表还在吗？", "scene": "跟巡检员走进地下机房时，手机没了信号。误关页面，刚抄好的一长串读数就得重来。", "fix": "先把草稿写进本机的 IndexedDB，网络恢复后逐条同步。再用断网、刷新和重开页面的组合反复测试。", "result": "测试中完整找回草稿的比例从 72% 提升到 99%。", "stat": "72% → 99%", "tech": "IndexedDB · React", "song": "地下信号", "genre": "氛围电子", "bpm": 72, "color": "#99c8ac", "seconds": 27.47}, {"id": "release", "name": "码头", "type": "开发者发布台", "case": "等一壶茶的发布", "quote": "又要等十八分钟？", "scene": "提交代码之后，大家常去泡茶。发布台还在重复安装相同的依赖，整套测试也只能排队执行。", "fix": "让构建复用依赖缓存，把测试拆成四组并行，并补上失败重试和回滚用例。", "result": "一次常规发布从 18 分钟缩短到 4 分钟。", "stat": "18 → 4 min", "tech": "Node.js · Docker", "song": "四分钟的节拍", "genre": "合成器放克", "bpm": 116, "color": "#f29a85", "seconds": 17.35}]</script><script src="interaction.js"></script><script type="text/plain" id="template-license">MIT License
+
+Copyright (c) 2026 WaHaiLong
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+</script></body></html>

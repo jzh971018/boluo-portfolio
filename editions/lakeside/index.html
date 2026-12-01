@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f4eb">
+<meta name="description" content="菠萝吹雪的软件工程手记。记于杭州，也记下检索、离线应用和发布工具背后的工作现场。">
+<title>湖畔手记 · 菠萝吹雪</title>
+<link rel="icon" type="image/png" href="../../assets/mascot/front.png">
+<link rel="stylesheet" href="layout.css">
+<script defer src="../../assets/catalog.js"></script>
+<script defer src="../../assets/switcher.js" data-edition="lakeside"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<div class="shell" id="cover">
+<header class="mast">
+  <a class="brand" href="#cover" aria-label="湖畔手记，回到封面"><i class="seal" aria-hidden="true"></i><span>湖畔手记</span></a>
+  <span class="brand-en" lang="en">Lakeside Notes</span>
+  <nav aria-label="目录"><a href="#notes">项目手记</a><a href="#author">关于作者</a><a class="mail-nav" href="#contact">来信</a></nav>
+  <a class="pdf" href="../../assets/resume.pdf" download="菠萝吹雪-软件工程师简历.pdf">简历 PDF <span aria-hidden="true">↓</span></a>
+</header>
+<main id="main">
+<section class="banner style1 orient-left" aria-labelledby="title">
+  <div class="content cover-copy">
+    <p class="byline"><i aria-hidden="true"></i>菠萝吹雪<span>/</span>软件工程师</p>
+    <h1 id="title">在湖边<span>，</span><br>写代码<em>。</em></h1>
+    <p class="intro">我在杭州写软件。下班后喜欢绕湖走一段，上班时喜欢坐到用软件的人旁边，看他在哪一步停得最久。</p>
+    <a class="read-more" href="#notes">翻开项目手记 <span aria-hidden="true">↓</span></a>
+  </div>
+  <figure class="image cover-art">
+    <div class="print-frame"><img id="cover-print" src="media/lake-print.webp" width="1122" height="1402" fetchpriority="high" alt="湖岸木刻风插画。深绿树枝下，一叶小舟划过浅绿色的水面，远山上方悬着一轮朱红的太阳。"></div>
+    <figcaption><span><i class="ink-dot" aria-hidden="true"></i>《雨歇，湖上》<span class="technique">木刻风数字插画</span></span><button type="button" id="open-print" hidden>看全幅 <b aria-hidden="true">↗</b></button></figcaption>
+  </figure>
+</section>
+<section class="notes" id="notes" aria-labelledby="notes-title">
+  <header class="section-head"><h2 id="notes-title">项目手记</h2><span lang="en">Field notes</span></header>
+  <div class="spotlight style1 orient-right reader">
+    <nav class="index" aria-label="三篇项目手记">
+      <a href="#note-slips"><small>一</small><span>在十万条文档里找一句话</span><b aria-hidden="true">→</b></a>
+<a href="#note-field"><small>二</small><span>走进没有信号的地下机房</span><b aria-hidden="true">→</b></a>
+<a href="#note-pier"><small>三</small><span>把发布时的等待还给人</span><b aria-hidden="true">→</b></a>
+    </nav>
+    <div class="content pages"><article class="entry" id="note-slips" tabindex="-1" aria-labelledby="note-slips-title">
+    <p class="note-meta">手记一　/　2023—2025</p>
+    <h3 id="note-slips-title">拾页 · 团队知识库</h3><p>同事记得那句话，也记得写它的人，偏偏忘了文档名。在「拾页」里加上作者和权限筛选，转圈的时间反而更长。</p><p>我把这批慢查询留下来逐条回放，给一起出现的筛选条件加了组合索引，再把权限检查移进查询。同样的十万条文档，最慢的那批搜索也快了起来。</p>
+    <figure class="facts"><figcaption>搜索响应耗时 · P95</figcaption><div class="measure-row"><span>改造前</span><div class="bar" aria-hidden="true"><i style="width:100%"></i></div><b>1,800 ms</b></div><div class="measure-row"><span>改造后</span><div class="bar" aria-hidden="true"><i style="width:13.33%"></i></div><b>240 ms</b></div></figure>
+    <p class="tools">PostgreSQL · TypeScript</p>
+    <nav class="note-turn" aria-label="拾页翻篇"><span></span><span>1 / 3</span><a href="#note-field">下一篇 →</a></nav></article>
+<article class="entry" id="note-field" tabindex="-1" aria-labelledby="note-field-title">
+    <p class="note-meta">手记二　/　2021—2023</p>
+    <h3 id="note-field-title">折线 · 离线巡检应用</h3><p>跟着巡检员下楼，手机的信号格一格格消失。他已经填好一半的表，最怕的就是误关页面，再把几十项读数抄一遍。</p><p>于是草稿先写进本机，等走出机房、网络恢复后，再逐条同步。我们反复做断网、刷新和重开测试，记下重新打开时还能找回整张表的次数。</p>
+    <figure class="facts"><figcaption>测试中完整恢复的草稿</figcaption><div class="measure-row"><span>改造前</span><div class="bar" aria-hidden="true"><i style="width:72%"></i></div><b>72%</b></div><div class="measure-row"><span>改造后</span><div class="bar" aria-hidden="true"><i style="width:99%"></i></div><b>99%</b></div></figure>
+    <p class="tools">React · IndexedDB</p>
+    <nav class="note-turn" aria-label="折线翻篇"><a href="#note-slips">← 上一篇</a><span>2 / 3</span><a href="#note-pier">下一篇 →</a></nav></article>
+<article class="entry" id="note-pier" tabindex="-1" aria-labelledby="note-pier-title">
+    <p class="note-meta">手记三　/　2025—至今</p>
+    <h3 id="note-pier-title">码头 · 开发者发布台</h3><p>过去，提完代码正好够去泡一壶茶。回来时进度条还在原地，因为每次发布都要重装相同的依赖，再把整套测试从头跑一遍。</p><p>在发布台「码头」里，我让未变化的依赖复用缓存，把测试拆成四组并行，并为超时、重试和回滚补上用例。现在，一次常规发布用四分钟就能完成。</p>
+    <figure class="facts"><figcaption>一次常规发布的耗时</figcaption><div class="measure-row"><span>改造前</span><div class="bar" aria-hidden="true"><i style="width:100%"></i></div><b>18 分钟</b></div><div class="measure-row"><span>改造后</span><div class="bar" aria-hidden="true"><i style="width:22.22%"></i></div><b>4 分钟</b></div></figure>
+    <p class="tools">Node.js · Docker</p>
+    <nav class="note-turn" aria-label="码头翻篇"><a href="#note-field">← 上一篇</a><span>3 / 3</span><a href="#note-slips">回到首篇 ↑</a></nav></article></div>
+  </div>
+</section>
+<section class="about" id="author" aria-labelledby="author-title">
+  <header class="section-head"><h2 id="author-title">关于作者</h2><span lang="en">Colophon</span></header>
+  <div class="bio-grid">
+    <div class="bio">
+      <h3>菠萝吹雪</h3>
+      <p>第一次做软件，是替学校机房做一本线上设备借用簿。毕业后写过巡检表单、知识库和发布工具，也一直留着修旧东西的习惯。桌上那把机械键盘，已经自己换过两回轴。</p>
+      <p class="skills">常用工具 <span>TypeScript · React · Node.js · PostgreSQL</span></p>
+    </div>
+    <dl class="timeline">
+      <div><dt>2025.04 — 至今</dt><dd>果核工具室<small>全栈工程师 · 开发者工具</small></dd></div>
+      <div><dt>2023.04 — 2025.03</dt><dd>纸间协作<small>软件工程师 · 知识库与搜索</small></dd></div>
+      <div><dt>2021.07 — 2023.03</dt><dd>岛屿软件<small>前端工程师 · 现场作业应用</small></dd></div>
+      <div><dt>2017 — 2021</dt><dd>青禾理工学院<small>软件工程 · 本科</small></dd></div>
+    </dl>
+  </div>
+</section>
+<section class="letters" id="contact" aria-labelledby="contact-title">
+ <div><p class="correspondence" lang="en">Correspondence</p><h2 id="contact-title">见字如面。</h2><p>对哪篇手记感兴趣，来信聊聊。</p></div>
+ <div class="envelope"><small>示例邮箱</small><a href="mailto:boluo@example.com" id="email">boluo@example.com</a><button hidden id="copy-email" type="button">复制邮箱</button><span id="copy-status" role="status"></span></div>
+</section>
+</main>
+<footer><p>菠萝吹雪 · 杭州 <span>／</span> 示例履历</p>
+<p>改编自 <a href="https://github.com/eddelbuettel/html5-story">Story</a> · <a href="https://html5up.net">HTML5 UP</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p><a href="#cover">回到封面 ↑</a></footer>
+</div>
+<dialog id="print-dialog" aria-labelledby="print-title"><div class="modal-bar"><h2 id="print-title">《雨歇，湖上》</h2><button id="close-print" type="button">合上 <span aria-hidden="true">×</span></button></div><img alt="雨后湖岸、树影、小舟与朱日的完整数字版画。"></dialog>
+<script src="interaction.js"></script>
+<script type="text/plain" id="font-license">Copyright 2012 Google Inc. All Rights Reserved.
+
+This Font Software is licensed under the SIL Open Font License,
+Version 1.1.
+
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font
+creation efforts of academic and linguistic communities, and to
+provide a free and open framework in which fonts may be shared and
+improved in partnership with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply to
+any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software
+components as distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to,
+deleting, or substituting -- in part or in whole -- any of the
+components of the Original Version, by changing formats or by porting
+the Font Software to a new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed,
+modify, redistribute, and sell modified and unmodified copies of the
+Font Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components, in
+Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the
+corresponding Copyright Holder. This restriction only applies to the
+primary font name as presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created using
+the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+</script>
+</body>
+</html>

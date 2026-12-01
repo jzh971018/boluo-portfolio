@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#172725">
+  <meta name="description" content="乘坐菠萝吹雪的三条工程线路，逐站探索搜索系统、团队发布台与离线巡检应用。">
+  <title>工程路线图 · 菠萝吹雪</title>
+  <link rel="icon" href="../../assets/mascot/front.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="transit.js"></script>
+<script defer src="../../assets/catalog.js"></script>
+<script defer src="../../assets/switcher.js" data-edition="transit"></script>
+</head>
+<body>
+  <a class="skip" href="#map">跳到线路图</a>
+  <header class="mast"><div class="rail-brand">
+    <svg class="emblem" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="3" fill="#f1d749"/><path d="M6 29h7L29 13h7M6 20h8l6-6h7M17 29h8l11-11" fill="none" stroke="#142522" stroke-width="4" stroke-linejoin="round"/></svg>
+    <span><strong>菠萝交通局</strong><small>BOLUO TRANSIT</small></span>
+  </div><nav aria-label="站点导航"><a href="../../">作品集总览</a><a href="../../assets/resume.pdf" download="菠萝吹雪-简历.pdf">下载简历 <span aria-hidden="true">↧</span></a></nav></header>
+  <main>
+    <section class="heading" aria-labelledby="title"><div><p class="overline">NETWORK GUIDE <span>/</span> HANGZHOU</p><h1 id="title">工程路线图<span lang="en">Engineering network</span></h1></div>
+      <p class="identity"><strong>菠萝吹雪</strong><span>软件工程师　杭州</span></p>
+    </section>
+    <div class="sheet">
+      <section class="diagram" id="map" tabindex="-1" aria-labelledby="map-heading">
+        <div class="map-toolbar"><h2 id="map-heading">路线索引</h2><div id="filters" role="group" aria-label="高亮线路"></div></div>
+        <div class="plot">
+          <svg id="network" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="工程线路图，选择车站查看项目，使用方向键沿线路移动"></svg>
+        </div>
+        <div class="legend"><span><i class="stop-key"></i>项目站</span><span><i class="hub-key"></i>换乘站</span><span class="hint">选站查看项目 <b aria-hidden="true">↗</b></span></div>
+      </section>
+      <aside class="detail" id="destination" aria-labelledby="stop-title" tabindex="-1">
+        <div class="detail-band"><span>到站信息</span><small>STATION GUIDE</small></div>
+        <div class="detail-content" aria-live="polite" aria-atomic="true">
+          <div class="ticket"><span id="code"></span><span class="glyph" aria-hidden="true">↗</span></div>
+          <h2 id="stop-title">菠萝总站</h2><p class="ename" id="stop-en" lang="en">Boluo Central</p>
+          <div id="station-art"></div>
+          <p class="case" id="case"></p><p class="narrative" id="narrative"></p>
+          <div id="fact"></div>
+        </div>
+        <div class="directions"><button type="button" id="previous">← 上一站</button><button type="button" id="next">下一站 →</button></div>
+        <a class="map-return" href="#map">↑ 回到线路图</a>
+      </aside>
+    </div>
+    <footer><span>菠萝吹雪 · 软件工程作品集</span><span>项目与经历为演示资料</span></footer>
+  </main>
+  <noscript><p>工程路线图需要启用 JavaScript。<a href="../../assets/resume.pdf">阅读 PDF 简历</a></p></noscript>
+</body>
+</html>

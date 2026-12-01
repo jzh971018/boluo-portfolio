@@ -1,0 +1,25 @@
+星云横卷 · 菠萝吹雪
+
+Ethereal — AJ / HTML5 UP
+https://html5up.net/ethereal
+Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+本地副本见 Ethereal.txt。
+
+使用的 GitHub 静态模板版本
+https://github.com/ms-studio/html5up-ethereal/tree/9bc363d62152ea88b07e38fbf4729cd9f59499d5
+
+保留了原作横向画卷、渐变面板、鼠标拖动、滚轮、键盘及灯箱实现。此次本地适配修改了 HTML、中文排版、资源路径、导航、灯箱的 WebP 支持与键盘焦点行为。第三方组件包括 jQuery、Responsive Tools、normalizeWheel 和 Font Awesome 5.9。Font Awesome 免费版的图标采用 CC BY 4.0，字体采用 SIL OFL 1.1，代码采用 MIT；原有图标和脚本声明保存在源文件中。
+
+星云摄影来自 NASA Image and Video Library。图片在本地缩放、转换为 WebP，并在页面内裁切。拍摄署名如下。
+
+创生之柱：NASA, ESA, and the Hubble Heritage Team (STScI/AURA)
+https://images.nasa.gov/details/GSFC_20171208_Archive_e000842
+
+猎户座：NASA/JPL-Caltech
+https://images.nasa.gov/details/PIA13005
+
+蛇夫座：NASA/JPL-Caltech/UCLA
+https://images.nasa.gov/details/PIA13455
+
+项目静物图取自本作品集共享素材。工程师履历、项目、指标及联系邮箱为演示设定。

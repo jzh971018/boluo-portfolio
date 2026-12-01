@@ -1,0 +1,2 @@
+.portrait .print-photo{display:grid;place-items:center;background:radial-gradient(ellipse at 35% 20%,#fcf1d7,#dcccac)}
+.portrait .print-photo img{display:block;width:90%;height:90%;object-fit:contain;object-position:center}

@@ -1,0 +1,7 @@
+.ghero .specimen-mount{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(0,1fr);align-items:center;gap:1rem;padding:1.5rem .75rem 1rem}
+.ghero .specimen-mount>.specimen-main{width:100%;height:auto;aspect-ratio:1;object-fit:contain;mix-blend-mode:normal;filter:drop-shadow(0 7px 6px #51533720)}
+.ghero .specimen-views{display:grid;gap:1.25rem;align-items:start;border-left:1px solid #999c8050;padding-left:.7rem}
+.ghero .specimen-views>span{display:grid;justify-items:center;gap:2px}
+.ghero .specimen-views img{display:block;height:auto;width:100%;aspect-ratio:1;object-fit:contain;mix-blend-mode:normal}
+.ghero .specimen-views small{font-size:clamp(9px,.76vw,11px);color:var(--muted)}
+@media(max-width:580px){.ghero .specimen-mount{grid-template-columns:1fr;padding:.25rem;gap:7px}.ghero .specimen-views{display:flex;justify-content:center;padding:5px 0 0;border-left:0;border-top:1px solid #999c8045;gap:2px}.ghero .specimen-views span{width:43%}.ghero .specimen-views small{font-size:8px}.ghero .specimen-mount>.specimen-main{aspect-ratio:1}.ghero .specimen-views img{max-width:46px}}
