@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171615">
+  <meta name="description" content="在菠萝吹雪的黑白摄影暗房里翻看三卷工程项目，比较底片与正片。">
+  <title>菠萝暗房 · 菠萝吹雪</title>
+  <link rel="icon" href="../../assets/mascot/front.png">
+  <link rel="stylesheet" href="darkroom.css">
+  <script src="darkroom.js" defer></script>
+<script defer src="../../assets/catalog.js?v=3a1bd5643f"></script>
+<script defer src="../../assets/switcher.js" data-edition="darkroom"></script>
+</head>
+<body>
+  <div class="room">
+    <header class="top">
+      <a href="../../index.html#styles" class="brand"><span class="aperture" aria-hidden="true"></span> 菠萝吹雪 <small>／ 作品集</small></a>
+      <nav aria-label="作品导航"><a href="#sheet">胶片目录</a><a href="../../assets/resume.pdf" download="菠萝吹雪-简历.pdf">下载简历</a></nav>
+    </header>
+    <main>
+      <div class="mast">
+        <div><p class="eyebrow"><span class="pilot"></span> SAFELIGHT ON <span class="line"></span> 工程摄影档案</p>
+          <h1>菠萝暗房<span lang="en">Darkroom</span></h1>
+        </div>
+        <p class="roll-count">黑白工程静物<br><b>03</b> 卷 / <b>09</b> 帧</p>
+      </div>
+      <div class="workspace">
+        <section class="viewer" aria-label="底片与正片对比">
+          <div class="view-top"><span class="framelabel"><i></i><span id="frame-id">01—A</span></span><span id="view-title" aria-live="polite">拾页 / 检索终端</span></div>
+          <div class="stage" id="stage" style="--cut:74%">
+            <img class="shot positive" src="../../reworks/media/study-3.webp" alt="置于工作台上的老式检索终端" draggable="false">
+            <img class="shot negative" src="../../reworks/media/study-3.webp" alt="" draggable="false">
+            <span class="cross top-left" aria-hidden="true"></span><span class="cross bottom-right" aria-hidden="true"></span>
+            <span class="blade" aria-hidden="true"><span>‹ ›</span></span>
+            <input id="develop" type="range" min="0" max="100" step="1" value="74" aria-label="显影分界，正片所占比例" aria-describedby="slider-help" aria-valuetext="正片 74%，底片 26%">
+          </div>
+          <div class="stage-footer"><div class="modes" aria-label="显影显示模式"><button type="button" data-cut="100" aria-pressed="false">正片</button><button type="button" data-cut="74" aria-pressed="true">对照</button><button type="button" data-cut="0" aria-pressed="false">底片</button></div><span id="slider-help">拖动分界线<span class="desk-help"> · 方向键微调</span></span><a class="pick-frame" href="#sheet">选帧 ↓</a></div>
+        </section>
+        <article class="notes" aria-labelledby="project-title">
+          <div class="note-head"><span>冲印记录</span><span id="roll-code">ROLL / 01</span></div>
+          <p class="category" id="category">知识库检索</p><h2 id="project-title">拾页</h2>
+          <p class="bodycopy" id="story">十万条知识库文档里，带权限过滤的查询拖慢了搜索。我把权限判断放进查询，再为常用筛选补上组合索引。</p>
+          <dl class="metric"><dt id="metric-name">P95 查询响应</dt><dd><span id="before">1,800</span><i class="change" aria-label="降至"></i><strong id="after">240</strong><small id="unit">ms</small></dd></dl>
+          <p class="tech" id="tech">PostgreSQL / TypeScript</p>
+          <div class="operator"><img src="../../assets/mascot/front.png" width="50" height="59" alt="戴黑方墨镜的菠萝吹雪"><span><b>菠萝吹雪</b><small>软件工程师 · 杭州</small></span></div>
+        </article>
+      </div>
+      <section class="contact" id="sheet" aria-labelledby="sheet-title">
+        <div class="sheet-head"><span class="eyebrow">CONTACT SHEET</span><h2 id="sheet-title">接触印样</h2><span class="tip">点选画格，更换项目与底片</span></div>
+        <div class="sheet-grid" id="filmstrip"></div>
+      </section>
+    </main>
+    <footer><span>菠萝吹雪 · 示例履历</span><a href="../../index.html#styles">作品集总览</a></footer>
+  </div>
+</body>
+</html>

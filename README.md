@@ -1,6 +1,6 @@
 # 菠萝吹雪 · 软件工程师作品集
 
-从[风格总览](index.html#styles)选一张封面，或在作品页里切换风格。17 个版本围绕同一位软件工程师和三个示例项目展开。驾驶展区可以开车，工程书架可以翻页，交互终端支持输入命令。各版共用[一页 PDF 简历](assets/resume.pdf)。
+从[在线风格总览](https://jzh971018.github.io/boluo-portfolio/#styles)选一张封面，或在作品页里切换风格。20 个版本围绕同一位软件工程师和三个示例项目展开。驾驶展区可以开车，工程书架可以翻页，交互终端支持输入命令。各版共用[一页 PDF 简历](assets/resume.pdf)。
 
 ## 本地预览
 
@@ -12,12 +12,15 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 浏览器打开 [http://127.0.0.1:8000/](http://127.0.0.1:8000/)。Windows 安装 Python 后也可以用 `py -m http.server 8000 --bind 127.0.0.1`。静态文件已准备好，网页所用图片、字体、音轨、模型及解码器都随项目提供，本地预览无需安装前端依赖。请保留目录层级，通过 HTTP 加载 JavaScript 模块与三维模型。驾驶体验需要支持 WebGL 的浏览器。
 
-## 17 个版本
+## 20 个版本
 
 点击名称可查看该版入口文件。浏览实际页面请使用本地预览或 Pages 地址。
 
 | 版本 | 可以体验什么 | 来源与许可 |
 | --- | --- | --- |
+| [菠萝暗房](editions/darkroom/index.html) | 选择工程静物底片，拖动显影线对照负片和照片 | [暗房交互参考](editions/darkroom/SOURCES.md) |
+| [提花织造所](editions/loom/index.html) | 切换项目布样和纱色，观察经纬纹样 | [编织设计参考](editions/loom/SOURCES.md) |
+| [潮汐观测站](editions/tide/index.html) | 切换观测站，拖动时间读潮位与项目记录 | [潮位图参考](editions/tide/SOURCES.md) |
 | [蓝黄原版](editions/original/index.html) | 叠放人物卡、滚动作品和履历 | 基于提供的网页简历源文件 |
 | [工程手册](editions/lab/index.html) | 从技术规格和实测结果看工程项目 | 视觉参考 [Teenage Engineering](https://teenage.engineering/products/computer-1) |
 | [植物手记](editions/garden/index.html) | 按主题浏览开发笔记 | 视觉参考 [Maggie Appleton](https://maggieappleton.com/garden) |

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#164cc0"><meta name="description" content="菠萝吹雪的软件工程作品集。选择观测站，沿模拟潮位曲线回看检索、发布和离线巡检项目。">
+  <title>潮汐观测站 · 菠萝吹雪</title>
+  <link rel="icon" href="../../assets/mascot/front.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="tide.js"></script>
+<script defer src="../../assets/catalog.js?v=3a1bd5643f"></script>
+<script defer src="../../assets/switcher.js" data-edition="tide"></script>
+</head>
+<body>
+  <a class="skip" href="#time">跳到观测时间</a>
+  <div class="ocean">
+    <header class="top"><a class="brand" href="../../" aria-label="菠萝吹雪作品集总览"><svg viewBox="0 0 36 34" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m13 26 2-13h6l2 13m-11 0h12m-10-13h8m-7 0V8h6v5m-7-5 4-4 4 4M2 30q4-3 8 0t8 0t8 0t8 0m-4-20-5 1m3-7-4 3M6 10l5 1M8 4l4 3"/></g></svg><span>BOLUO <strong>COASTAL LAB</strong></span></a>
+      <nav aria-label="页面导航"><a href="../../">作品集总览</a><a href="../../assets/resume.pdf" download="菠萝吹雪-简历.pdf">简历 <span aria-hidden="true">↧</span></a></nav></header>
+    <main>
+      <div class="headline"><div><p class="author">菠萝吹雪 <i></i> 软件工程师</p><h1>潮汐观测站</h1><p class="english" lang="en">Tide Observatory</p></div>
+        <div class="coast-clock" aria-hidden="true"><svg id="dial" viewBox="0 0 124 124"></svg><span>24 H / 潮时表</span></div>
+        <div class="observation"><p>所选时刻潮位 <span>· 演示</span></p><div><strong id="height">—</strong><b>m</b></div><p class="motion" id="trend">读取中</p></div>
+      </div>
+      <div class="station-switch" role="group" aria-label="项目观测站">
+        <button type="button" data-station="search" aria-pressed="true"><span>01</span>拾页湾</button>
+        <button type="button" data-station="release" aria-pressed="false"><span>02</span>码头港</button>
+        <button type="button" data-station="field" aria-pressed="false"><span>03</span>折线礁</button>
+      </div>
+      <section class="plot-block" aria-label="所选观测站的二十四小时演示潮位图">
+        <div class="plot-top"><span id="station-caption">01 / INDEX BAY</span><span id="range-caption">24 HOUR TIDE RECORD</span></div>
+        <div class="plot" id="plot"><svg id="tide-chart" aria-hidden="true"></svg></div>
+        <div class="tuner"><label for="time">观测时间 <output id="clock" for="time">13:30</output></label><input id="time" type="range" min="0" max="1440" step="5" value="810" aria-describedby="time-help"><small id="time-help">拖动或用方向键调节</small></div>
+      </section>
+    </main>
+  </div>
+  <section class="log" aria-labelledby="event-title">
+    <div class="log-heading"><p>工程日志 <i></i> <span lang="en">FIELD NOTES</span></p><h2 id="station-name">拾页湾</h2><p id="project"></p><dl><dt>项目结果</dt><dd id="result"></dd></dl></div>
+    <article class="event" aria-live="polite" aria-atomic="true"><div class="event-meta"><span class="period" id="event-period"></span><span id="event-index"></span></div><h3 id="event-title"></h3><p id="event-body"></p></article>
+    <div class="event-controls"><button type="button" id="prev-event" aria-label="上一条工程事件">←</button><button type="button" id="next-event" aria-label="下一条工程事件">→</button></div>
+  </section>
+  <footer><span>菠萝吹雪 · 杭州</span><span>项目与潮位均为演示，不作航海依据。</span></footer>
+  <noscript><p>互动潮图需要 JavaScript。<a href="../../assets/resume.pdf">下载软件工程师简历</a></p></noscript>
+</body>
+</html>

@@ -1,5 +1,8 @@
 /* Entries are ordered as they appear in the collection. Paths are relative to the repository root. */
 window.boluoEditions = [
+  {id:'darkroom', path:'editions/darkroom/', title:'菠萝暗房', group:'视觉实验', note:'挑一格底片，拖动显影线，看工程静物从负片变成照片。'},
+  {id:'loom', path:'editions/loom/', title:'提花织造所', group:'视觉实验', note:'挑一块项目布样，换一组纱色，看经纬交织成纹。'},
+  {id:'tide', path:'editions/tide/', title:'潮汐观测站', group:'交互体验', note:'换一个观测站，沿着潮位曲线读开发现场的时间记录。'},
   {id:'transit', path:'editions/transit/', title:'工程路线图', group:'交互体验', note:'沿线路选站，查阅每个工程项目的站点档案。'},
   {id:'capsule', path:'editions/capsule/', title:'菠萝扭蛋屋', group:'交互体验', note:'转动旋钮，打开一颗装着开发故事的扭蛋。'},
   {id:'debug-comics', path:'editions/debug-comics/', title:'开发现场画报', group:'图文叙事', note:'翻开三篇菠萝工程师的现场漫画。'},

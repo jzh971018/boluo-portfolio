@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1eedf">
+  <meta name="description" content="菠萝吹雪的织样作品册。挑一块提花布，换一束纱，翻面看工程项目。">
+  <title>提花织造所 · 菠萝吹雪</title>
+  <link rel="icon" type="image/png" href="../../assets/mascot/front.png">
+  <link rel="stylesheet" href="loom.css">
+<script defer src="../../assets/catalog.js?v=3a1bd5643f"></script>
+<script defer src="../../assets/switcher.js" data-edition="loom"></script>
+</head>
+<body>
+  <a class="skip" href="#swatches">跳到织样目录</a>
+  <header class="mast">
+    <a href="../../index.html" class="brand"><span class="knot" aria-hidden="true"></span><span>菠萝吹雪 <small>软件工程师</small></span></a>
+    <nav aria-label="页面导航"><a href="#swatches">织样目录</a><a href="../../assets/resume.pdf" download="菠萝吹雪-简历.pdf">下载简历 <span>↗</span></a></nav>
+  </header>
+  <main>
+    <div class="mast-title">
+      <h1>提花织造所<span class="mark" aria-hidden="true">✳</span></h1>
+      <p>Jacquard<br><i>Studies</i></p>
+    </div>
+    <section class="workbench" aria-label="提花织物样本册">
+      <figure class="board">
+        <div class="cloth-shadow">
+          <canvas id="cloth" role="img" aria-label="拾页菱窗纹，靛蓝配色，正面"></canvas>
+        </div>
+        <div class="sewn-label" aria-hidden="true"><b id="sample-code">BL / 01</b><small id="label-name">菱窗纹</small></div>
+        <figcaption><span id="surface-text">正面 · 菱窗纹</span><span id="palette-text">经纬配色 / 靛蓝</span></figcaption>
+      </figure>
+      <section class="sheet" id="project" aria-labelledby="project-title">
+        <div class="sheet-id"><span>工程样本 <b id="issue">01</b> / 03</span><i aria-hidden="true"></i></div>
+        <h2 id="project-title">拾页</h2>
+        <p id="discipline" class="discipline">团队知识库 · 菱窗纹</p>
+        <p id="description" class="description"></p>
+        <div class="metric"><b id="metric-value"></b><span id="metric-label"></span></div>
+        <div class="settings">
+          <fieldset><legend>选纱</legend><div id="colors" class="colors" aria-label="织样配色"></div></fieldset>
+          <button type="button" id="flip" aria-pressed="false"><span aria-hidden="true">⇄</span><span id="flip-text">翻看反面</span></button>
+        </div>
+        <p id="stack" class="stack"></p>
+      </section>
+    </section>
+    <section class="library" id="swatches" aria-labelledby="swatches-title">
+      <div class="library-head"><h2 id="swatches-title">织样目录</h2><span>选择织样，查阅对应项目</span></div>
+      <div class="samples" id="samples" aria-label="三个项目织样"></div>
+    </section>
+    <section class="maker" aria-labelledby="maker-title">
+      <div class="maker-person"><img src="../../assets/mascot/front.png" width="70" height="70" alt="戴墨镜的菠萝吹雪"><div><h2 id="maker-title">菠萝吹雪</h2><p>软件工程师 · 杭州</p></div></div>
+      <p>我在杭州做搜索、开发工具和离线应用。工作以外，喜欢拆旧键盘，逛二手书店。</p>
+      <a href="mailto:boluo@example.com">boluo@example.com ↗</a>
+    </section>
+  </main>
+  <p id="status" class="sr" aria-live="polite" aria-atomic="true"></p>
+  <footer><span>履历、项目与邮箱为演示设定</span><a href="https://github.com/leifrogers/krokbragd">织样交互参考 ↗</a></footer>
+  <script src="swatches.js"></script><script src="studio.js"></script>
+</body></html>
